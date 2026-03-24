@@ -1,2 +1,2 @@
 console.log("hello eminem")
-console.log("namaste ji akise hai aap log")
+console.log("namaste ji  hai aap log")
